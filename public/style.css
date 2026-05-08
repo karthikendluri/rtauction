@@ -1,0 +1,91 @@
+body {
+    font-family: system-ui, 'Segoe UI', monospace;
+    background: #f1f5f9;
+    margin: 0;
+    padding: 2rem;
+}
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+h1 {
+    text-align: center;
+    color: #0f172a;
+}
+.product-card {
+    background: white;
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-left: 6px solid #3b82f6;
+}
+.product-title {
+    font-size: 1.8rem;
+    margin: 0 0 0.5rem;
+}
+.description {
+    color: #334155;
+    margin-bottom: 1rem;
+}
+.current-bid {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #0f172a;
+}
+.bid-count {
+    color: #475569;
+    margin-bottom: 1rem;
+}
+.timer {
+    font-family: monospace;
+    font-size: 1.4rem;
+    background: #e2e8f0;
+    display: inline-block;
+    padding: 0.3rem 1rem;
+    border-radius: 2rem;
+    margin: 0.5rem 0;
+}
+.bid-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+.bid-input {
+    padding: 0.6rem 1rem;
+    font-size: 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 2rem;
+    flex: 1;
+}
+.bid-btn {
+    background: #3b82f6;
+    border: none;
+    color: white;
+    font-weight: bold;
+    padding: 0.6rem 1.5rem;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.bid-btn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+.error-msg {
+    color: #dc2626;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+}
+.success-msg {
+    color: #16a34a;
+}
+.ended-badge {
+    background: #ef4444;
+    color: white;
+    border-radius: 2rem;
+    padding: 0.2rem 1rem;
+    display: inline-block;
+    margin-left: 1rem;
+    font-size: 0.9rem;
+}
